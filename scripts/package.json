@@ -11,13 +11,13 @@
     "@semalam/policy": "workspace:*",
     "drand-client": "^1.4.2",
     "tlock-js": "^0.9.0",
-    "viem": "^2.57.13",
+    "viem": "^2.58.8",
     "zod": "^4.6.7",
     "@semalam/sim": "workspace:*",
     "@semalam/beacon": "workspace:*"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
