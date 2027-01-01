@@ -9,7 +9,7 @@
     "test": "tsx --test test/policy.test.ts test/cov-compile.test.ts"
   },
   "dependencies": {
-    "viem": "^2.57.13",
+    "viem": "^2.58.16",
     "zod": "^4.6.7"
   },
   "exports": {
@@ -17,8 +17,8 @@
     "./compile": "./src/compile.ts"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   }
 }
